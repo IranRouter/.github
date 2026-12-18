@@ -25,7 +25,7 @@
 <td width="50%" valign="top" align="right">
 <img src="./assets/key.svg" width="56" alt=""><br>
 <b>یک کلید، همهٔ مدل‌ها</b><br>
-مدل‌های متن، کد، تصویر و صدا، همه پشت یک کلید <code>ir-</code>.
+مدل‌های متن، کد، تصویر و صدا، همه پشت یک کلید <code>ir-‎</code>
 </td>
 <td width="50%" valign="top" align="right">
 <img src="./assets/wallet.svg" width="56" alt=""><br>
@@ -61,7 +61,7 @@ from openai import OpenAI
 client = OpenAI(api_key="ir-...", base_url="https://iranrouter.com/v1")
 resp = client.chat.completions.create(
     model="deepseek/deepseek-v4-flash",
-    messages=[{"role": "user", "content": "سلام! خودت را معرفی کن."}],
+    messages=[{"role": "user", "content": "سلام"}],
 )
 print(resp.choices[0].message.content)
 ```
